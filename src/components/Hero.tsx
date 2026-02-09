@@ -78,10 +78,10 @@ const Hero = ({ isOpen }: { isOpen: boolean }) => {
             />
             <div className="space-y-2">
               <p className="text-2xl md:text-3xl text-amber-800 font-semibold">
-                Full Stack - Web Developer
+                Open-Source Contributor & Full-Stack Developer
               </p>
               <p className="text-lg md:text-xl text-amber-700">
-                Crafting beautiful and functional web experiences
+                Building tools that serve 2500+ students. Preparing for GSoC 2026.
               </p>
             </div>
           </div>
